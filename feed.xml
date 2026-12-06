@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>nana adane</title>
-    <link>https://nanaadane.com</link>
+    <link>https://nanaadane.dev</link>
     <description>Blog posts from nana adane</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 23:57:45 +0100</lastBuildDate>
-    <atom:link href="https://nanaadane.com/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 05:52:18 +0100</lastBuildDate>
+    <atom:link href="https://nanaadane.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Building a Frictionless Publishing System with Emacs</title>
-      <link>https://nanaadane.com/blog/2026-02-01-org-personal-site.html</link>
-      <guid>https://nanaadane.com/blog/2026-02-01-org-personal-site.html</guid>
+      <link>https://nanaadane.dev/blog/2026-02-01-org-personal-site.html</link>
+      <guid>https://nanaadane.dev/blog/2026-02-01-org-personal-site.html</guid>
       <pubDate>Sun, 01 Feb 2026 00:00:00 +0100</pubDate>
       <description>I rebuilt my personal site from scratch, and this time I did it right. No static site generator to install, no Ruby dependencies to manage, no build scripts scattered across my system. Just Emacs, org-mode, and a custom package I built to tie it all together.
 </description>
     </item>
     <item>
       <title>OpenCode</title>
-      <link>https://nanaadane.com/blog/2026-02-01-opencode.html</link>
-      <guid>https://nanaadane.com/blog/2026-02-01-opencode.html</guid>
+      <link>https://nanaadane.dev/blog/2026-02-01-opencode.html</link>
+      <guid>https://nanaadane.dev/blog/2026-02-01-opencode.html</guid>
       <pubDate>Sun, 01 Feb 2026 00:00:00 +0100</pubDate>
       <description>#+CAPTION: OpenCode in Action
 #+ATTR_HTML: :alt OpenCode terminal interface :width 1824 :height 1488
@@ -27,32 +27,32 @@
     </item>
     <item>
       <title>dwarf-fortress</title>
-      <link>https://nanaadane.com/blog/dwarf-fortress.html</link>
-      <guid>https://nanaadane.com/blog/dwarf-fortress.html</guid>
+      <link>https://nanaadane.dev/blog/dwarf-fortress.html</link>
+      <guid>https://nanaadane.dev/blog/dwarf-fortress.html</guid>
       <pubDate>Thu, 21 Dec 2023 14:03:00 +0100</pubDate>
       <description>Dwarf Fortress is game with old looking ASCII graphics, procedurally generated worlds, characters and lore. What&apos;s not to love about it.
 </description>
     </item>
     <item>
       <title>binder wiki engine</title>
-      <link>https://nanaadane.com/blog/binder-wiki.html</link>
-      <guid>https://nanaadane.com/blog/binder-wiki.html</guid>
+      <link>https://nanaadane.dev/blog/binder-wiki.html</link>
+      <guid>https://nanaadane.dev/blog/binder-wiki.html</guid>
       <pubDate>Thu, 19 May 2022 17:42:00 +0200</pubDate>
       <description>I&apos;ve decided to migrate binder from a static blog generator to a static wiki engine. This is so that I can better capture and organise my thoughts, learnings and projects.
 </description>
     </item>
     <item>
       <title>binder</title>
-      <link>https://nanaadane.com/blog/binder.html</link>
-      <guid>https://nanaadane.com/blog/binder.html</guid>
+      <link>https://nanaadane.dev/blog/binder.html</link>
+      <guid>https://nanaadane.dev/blog/binder.html</guid>
       <pubDate>Sat, 22 Jan 2022 04:53:00 +0100</pubDate>
       <description>In an attempt to get over a case of [[https://twitter.com/NanaOAdane/status/1484731437265920004?s=20][coder&apos;s block]], I built myself a static generator. It&apos;s called *binder*. /It&apos;s what generated what you&apos;re reading now./
 </description>
     </item>
     <item>
       <title>In the beginning..</title>
-      <link>https://nanaadane.com/blog/in-the-beginning.html</link>
-      <guid>https://nanaadane.com/blog/in-the-beginning.html</guid>
+      <link>https://nanaadane.dev/blog/in-the-beginning.html</link>
+      <guid>https://nanaadane.dev/blog/in-the-beginning.html</guid>
       <pubDate>Thu, 25 Sep 2014 00:25:00 +0200</pubDate>
       <description>So here I am in the middle of the night creating my first statically generated blog. I never got a hang of blogging (before this]. I tried using many platforms. [Blogger|http://jackof1trade.blogspot.com/], [Tumblr|http://w-r-x.tumblr.com/] (I must admit my Tumblr blog loooked the coolest], Wordpress and even Medium but they never allowed me to type in [Vim|http://vim-adventures.com/] as I am now :p. Basically what I did here was to get [Hexo|http://hexo.io/] installed, figured out how to get themes for it and finally how to write post and deploy.
 </description>
